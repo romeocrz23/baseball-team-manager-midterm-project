@@ -216,3 +216,4 @@ class Lineup:
             hits: New hits value.
         """
         self.get(lineup_number).set_stats(ab, hits)
+        
