@@ -109,3 +109,4 @@ def save_lineup(lineup: Lineup) -> None:
         writer = csv.writer(f)
         for p in lineup:
             writer.writerow([p.full_name, p.pos, p.ab, p.hits])
+            
